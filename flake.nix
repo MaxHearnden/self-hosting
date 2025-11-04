@@ -7,10 +7,9 @@
     packages = lib.mapAttrs (system: pkgs: {
       default = pkgs.dockerTools.buildImage {
         name = "compsoc-container";
-        tag = "0.1.0";
+        tag = "0.2.0";
         copyToRoot = [
           pkgs.busybox
-          pkgs.nix
           pkgs.bashInteractive
           pkgs.coreutils-full
           pkgs.gnutar
@@ -25,6 +24,9 @@
           pkgs.findutils
           pkgs.dig
           pkgs.p11-kit.bin
+          pkgs.neovim
+          pkgs.emacs
+          pkgs.nano
 
           pkgs.nss.tools
 

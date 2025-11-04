@@ -1,4 +1,5 @@
 ::sysinit:mkdir -p /tmp /run/knot /run/caddy /var/log
+::sysinit:chmod -R u+w /etc
 ::wait:/bin/knotd -d
 ::respawn:/bin/caddy run --config /etc/caddy/caddy_config --adapter caddyfile --watch
 ::askfirst:-/bin/sh
