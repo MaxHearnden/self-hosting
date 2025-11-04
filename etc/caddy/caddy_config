@@ -1,0 +1,10 @@
+{
+	admin "unix//run/caddy/caddy.sock"
+	log default {
+		output file /var/log/caddy.log
+	}
+}
+
+localhost {
+	respond "Test server"
+}

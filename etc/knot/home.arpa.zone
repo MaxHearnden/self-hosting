@@ -1,0 +1,5 @@
+@ SOA dns mail 1 600 60 3600 600
+@ NS dns
+
+dns A 127.0.0.1
+dns AAAA ::1
